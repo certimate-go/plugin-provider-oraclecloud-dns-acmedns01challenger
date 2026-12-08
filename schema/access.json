@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "oraclecloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "authMethod",
+        "valueType": "radio",
+        "labelKey": "plugin.oraclecloud-dns.access.authMethod.label",
+        "required": true,
+        "default": "apikey",
+        "defaultOnMissing": true,
+        "options": [
+          {
+            "value": "apikey",
+            "labelKey": "plugin.oraclecloud-dns.access.authMethod.option.apikey"
+          },
+          {
+            "value": "instanceprincipal",
+            "labelKey": "plugin.oraclecloud-dns.access.authMethod.option.instanceprincipal"
+          },
+          {
+            "value": "resourceprincipal",
+            "labelKey": "plugin.oraclecloud-dns.access.authMethod.option.resourceprincipal"
+          }
+        ]
+      },
+      {
+        "name": "privateKey",
+        "valueType": "fileText",
+        "labelKey": "plugin.oraclecloud-dns.access.privateKey.label",
+        "placeholderKey": "plugin.oraclecloud-dns.access.privateKey.placeholder",
+        "tooltipKey": "plugin.oraclecloud-dns.access.privateKey.tooltip",
+        "tooltipHtml": true,
+        "secret": true,
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "requiredWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "validateWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ],
+            "validator": "pem_private_key"
+          }
+        ]
+      },
+      {
+        "name": "privateKeyPassphrase",
+        "valueType": "secret",
+        "labelKey": "plugin.oraclecloud-dns.access.privateKeyPassphrase.label",
+        "placeholderKey": "plugin.oraclecloud-dns.access.privateKeyPassphrase.placeholder",
+        "secret": true,
+        "autoComplete": "new-password",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "publicKeyFingerprint",
+        "valueType": "text",
+        "labelKey": "plugin.oraclecloud-dns.access.publicKeyFingerprint.label",
+        "placeholderKey": "plugin.oraclecloud-dns.access.publicKeyFingerprint.placeholder",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "requiredWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "validateWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ],
+            "validator": "regex",
+            "params": {
+              "pattern": "^[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){15}$"
+            }
+          }
+        ]
+      },
+      {
+        "name": "tenancyOcid",
+        "valueType": "text",
+        "labelKey": "plugin.oraclecloud-dns.access.tenancyOcid.label",
+        "placeholderKey": "plugin.oraclecloud-dns.access.tenancyOcid.placeholder",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "requiredWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "validateWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ],
+            "validator": "regex",
+            "params": {
+              "pattern": "^ocid\\d\\..{1,}$"
+            }
+          }
+        ]
+      },
+      {
+        "name": "userOcid",
+        "valueType": "text",
+        "labelKey": "plugin.oraclecloud-dns.access.userOcid.label",
+        "placeholderKey": "plugin.oraclecloud-dns.access.userOcid.placeholder",
+        "visibleWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "requiredWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ]
+          }
+        ],
+        "validateWhen": [
+          {
+            "field": "authMethod",
+            "op": "eq",
+            "values": [
+              "apikey"
+            ],
+            "validator": "regex",
+            "params": {
+              "pattern": "^ocid\\d\\..{1,}$"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

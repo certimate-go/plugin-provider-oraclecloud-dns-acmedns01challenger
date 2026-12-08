@@ -6,5 +6,21 @@
   "plugin.oraclecloud-dns.config.region.placeholder": "请输入 OCI DNS 服务区域（例如：us-phoenix-1）",
   "plugin.oraclecloud-dns.config.compartmentOcid.label": "OCI 资源区间 OCID",
   "plugin.oraclecloud-dns.config.compartmentOcid.tooltip": "这是什么？请参阅 <a href=\"https://docs.oracle.com/en-us/iaas/Content/Identity/compartments/managingcompartments.htm\" target=\"_blank\">https://docs.oracle.com/en-us/iaas/Content/Identity/compartments/managingcompartments.htm</a>",
-  "plugin.oraclecloud-dns.config.compartmentOcid.placeholder": "请输入 OCI 资源区间 OCID"
+  "plugin.oraclecloud-dns.config.compartmentOcid.placeholder": "请输入 OCI 资源区间 OCID",
+  "plugin.oraclecloud-dns.access.name": "OCI（Oracle Cloud Infrastructure）",
+  "plugin.oraclecloud-dns.access.authMethod.label": "OCI API 认证方式",
+  "plugin.oraclecloud-dns.access.authMethod.option.apikey": "API Key",
+  "plugin.oraclecloud-dns.access.authMethod.option.instanceprincipal": "Instance Principal",
+  "plugin.oraclecloud-dns.access.authMethod.option.resourceprincipal": "Resource Principal",
+  "plugin.oraclecloud-dns.access.privateKey.label": "OCI API 签名私钥",
+  "plugin.oraclecloud-dns.access.privateKey.placeholder": "请输入 OCI API 签名私钥",
+  "plugin.oraclecloud-dns.access.privateKey.tooltip": "这是什么？请参阅 <a href=\"https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm\" target=\"_blank\">https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm</a>",
+  "plugin.oraclecloud-dns.access.privateKeyPassphrase.label": "OCI API 签名私钥口令（可选）",
+  "plugin.oraclecloud-dns.access.privateKeyPassphrase.placeholder": "请输入 OCI API 签名私钥口令",
+  "plugin.oraclecloud-dns.access.publicKeyFingerprint.label": "OCI API 签名公钥指纹",
+  "plugin.oraclecloud-dns.access.publicKeyFingerprint.placeholder": "请输入 OCI API 签名公钥指纹",
+  "plugin.oraclecloud-dns.access.tenancyOcid.label": "OCI 租户 OCID",
+  "plugin.oraclecloud-dns.access.tenancyOcid.placeholder": "请输入 OCI 租户 OCID",
+  "plugin.oraclecloud-dns.access.userOcid.label": "OCI 用户 OCID",
+  "plugin.oraclecloud-dns.access.userOcid.placeholder": "请输入 OCI 用户 OCID"
 }
