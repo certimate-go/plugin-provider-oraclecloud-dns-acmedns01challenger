@@ -1,0 +1,66 @@
+{
+  "provider_type": "oraclecloud-dns",
+  "repository": "certimate-go/plugin-provider-oraclecloud-dns-acmedns01challenger",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "d1a8fe697b4649bd30dbd6012c59f09917c9b20d",
+  "build_run_id": "48009568000",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6675568,
+      "sha256": "0cfafcd02565e95dde724777232d9741751b80bddb591aa0b2fb427903cc17dc"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 6317509,
+      "sha256": "8a3e4610ed114fde79d8d97d05c41ccc178cf8c9583aacd29505d37c1e989554"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6658698,
+      "sha256": "af7d3662172a36f7305656182600cc153943e36b1c70c4025f90ccdf172b0534"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 6276441,
+      "sha256": "65c8d101882cf22de3538a77d0ca6eae5907a629e47d53dd9b01cd973c43de18"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 6039448,
+      "sha256": "09e9ce3b0930de4dcb03f9421767fecc7f3c5bf928f2ae3b855a3a0be96e33e0"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6398598,
+      "sha256": "9bbbe8f352675bf6d49f87a374b847489fc6de9b37dde3ceca198ad85c46399e"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6832607,
+      "sha256": "d70edf7b71187d76f151c41230abfd9d75869985d6336b768e59d106545ed28b"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 6123213,
+      "sha256": "efedda531849dc0e2e669368836d704e972ce7fc0590f4c047dc8b0a19adfbac"
+    }
+  ]
+}
