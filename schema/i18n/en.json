@@ -6,5 +6,21 @@
   "plugin.oraclecloud-dns.config.region.placeholder": "Please enter OCI DNS region (e.g. us-phoenix-1)",
   "plugin.oraclecloud-dns.config.compartmentOcid.label": "OCI compartment OCID",
   "plugin.oraclecloud-dns.config.compartmentOcid.tooltip": "For more information, see <a href=\"https://docs.oracle.com/en-us/iaas/Content/Identity/compartments/managingcompartments.htm\" target=\"_blank\">https://docs.oracle.com/en-us/iaas/Content/Identity/compartments/managingcompartments.htm</a>",
-  "plugin.oraclecloud-dns.config.compartmentOcid.placeholder": "Please enter OCI compartment OCID"
+  "plugin.oraclecloud-dns.config.compartmentOcid.placeholder": "Please enter OCI compartment OCID",
+  "plugin.oraclecloud-dns.access.name": "OCI (Oracle Cloud Infrastructure)",
+  "plugin.oraclecloud-dns.access.authMethod.label": "OCI API authentication method",
+  "plugin.oraclecloud-dns.access.authMethod.option.apikey": "API key",
+  "plugin.oraclecloud-dns.access.authMethod.option.instanceprincipal": "Instance principal",
+  "plugin.oraclecloud-dns.access.authMethod.option.resourceprincipal": "Resource principal",
+  "plugin.oraclecloud-dns.access.privateKey.label": "OCI API signing private key",
+  "plugin.oraclecloud-dns.access.privateKey.placeholder": "Please enter OCI API signing private key",
+  "plugin.oraclecloud-dns.access.privateKey.tooltip": "For more information, see <a href=\"https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm\" target=\"_blank\">https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm</a>",
+  "plugin.oraclecloud-dns.access.privateKeyPassphrase.label": "OCI API signing private key passphrase (Optional)",
+  "plugin.oraclecloud-dns.access.privateKeyPassphrase.placeholder": "Please enter OCI API signing private key passphrase",
+  "plugin.oraclecloud-dns.access.publicKeyFingerprint.label": "OCI API signing public key fingerprint",
+  "plugin.oraclecloud-dns.access.publicKeyFingerprint.placeholder": "Please enter OCI API signing public key fingerprint",
+  "plugin.oraclecloud-dns.access.tenancyOcid.label": "OCI tenancy OCID",
+  "plugin.oraclecloud-dns.access.tenancyOcid.placeholder": "Please enter OCI tenancy OCID",
+  "plugin.oraclecloud-dns.access.userOcid.label": "OCI user OCID",
+  "plugin.oraclecloud-dns.access.userOcid.placeholder": "Please enter OCI user OCID"
 }

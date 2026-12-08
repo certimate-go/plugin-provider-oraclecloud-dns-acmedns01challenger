@@ -7,6 +7,7 @@ require (
 	github.com/go-acme/lego/v5 v5.6.0
 	github.com/hashicorp/go-plugin v1.8.0
 	github.com/nrdcg/oci-go-sdk/common/v1065 v1065.128.0
+	github.com/nrdcg/oci-go-sdk/dns/v1065 v1065.128.0
 )
 
 require (
@@ -21,7 +22,6 @@ require (
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/miekg/dns v1.1.73 // indirect
-	github.com/nrdcg/oci-go-sdk/dns/v1065 v1065.128.0 // indirect
 	github.com/oklog/run v1.1.0 // indirect
 	github.com/sony/gobreaker/v2 v2.4.0 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
